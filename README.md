@@ -81,6 +81,7 @@ Windows 下把 `export` 换成设置 `ANDROID_HOME` 环境变量（或写 `local
 - 仅用于自有车辆或已获授权设备；应用不会上传任何个人信息，诊断日志保存在本机
 - 更新源默认留空（`MainActivity.UPDATE_URL = ""`），不联网检查更新；如需启用，在源码中填写自己的 version.json 地址（code / version / url / code_text / note / notice / notice_url / notice_btn）
 - 仓库不包含签名密钥、构建产物、个人主页/网盘链接、捐赠信息或聊天记录
+- 完整免责声明与风险提示见 [DISCLAIMER.md](DISCLAIMER.md)，内容与 App 首次启动时显示的条款一致
 
 ## 开源许可
 
